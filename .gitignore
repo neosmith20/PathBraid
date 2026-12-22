@@ -1,0 +1,43 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local.env
+*.key
+*.pfx
+*.p12
+*.pem
+*.token
+secrets/
+credentials/
+private/
+
+# Diagnostics, captures and personal data
+*.log
+*.pcap
+*.pcapng
+*.dmp
+*.core
+crash-reports/
+diagnostics/
+
+# Local editor and operating system output
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated builds, packages and test output
+target/
+build/
+dist/
+out/
+coverage/
+*.exe
+*.msi
+*.deb
+*.dll
+*.pdb
+
+# Local AI tooling configuration (shared policies remain tracked)
+.claude/settings.local.json
